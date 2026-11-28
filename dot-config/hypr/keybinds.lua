@@ -34,11 +34,11 @@ hl.bind("PRINT",                  hl.dsp.exec_cmd(screeshotter))
 hl.bind("SUPER + V",              hl.dsp.exec_cmd(clipboard))
 
 -- Window Manipulation
-hl.bind("SUPER + Q", hl.dsp.window.close())
-hl.bind("SUPER + F", hl.dsp.window.float({ action = "toggle" }))
-hl.bind("SUPER + P", hl.dsp.window.pseudo())
+hl.bind("SUPER + Q",              hl.dsp.window.close())
+hl.bind("SUPER + F",              hl.dsp.window.float({ action = "toggle" }))
+hl.bind("SUPER + W",              hl.dsp.layout("togglesplit"))
 hl.bind("CONTROL + ALT + DELETE", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
-hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd("hyprctl kill"))
+hl.bind("SUPER + SHIFT + Q",      hl.dsp.exec_cmd("hyprctl kill"))
 
 -- Window Traversal & Transposition (Vim binds)
 hl.bind("SUPER + H", hl.dsp.focus({ direction = "left" }))
