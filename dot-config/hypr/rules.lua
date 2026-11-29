@@ -83,6 +83,16 @@ hl.window_rule({
 	float = true,
 })
 
+hl.window_rule({
+	match = {
+	        class = "com.github.wwmm.easyeffects",
+	},
+
+	move = "monitor_w-1080-16 50",
+	size = {1080, 760},
+	float = true,
+})
+
 -- Force apps to open on second monitor workspaces
 hl.window_rule({ match = { class = "spotify" },                  workspace = "S",   monitor = "DP-1", })
 hl.window_rule({ match = { class = "discord" },                  workspace = "D",   monitor = "DP-1", })
