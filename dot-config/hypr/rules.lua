@@ -75,21 +75,28 @@ hl.window_rule({
 })
 
 hl.window_rule({
-	match = {
-	        class = "org.openrgb.OpenRGB",
-	},
+	match = { class = "org.openrgb.OpenRGB" },
 
 	size = {1130, 650},
 	float = true,
 })
 
 hl.window_rule({
-	match = {
-	        class = "com.github.wwmm.easyeffects",
-	},
+	match = { class = "com.github.wwmm.easyeffects" },
 
 	move = "monitor_w-1080-16 50",
 	size = {1080, 760},
+	float = true,
+})
+
+hl.window_rule({
+	match = {
+	        class = "syncthingtray",
+		title = "Syncthing( Tray)*",
+	},
+
+	move = "monitor_w-920-16 50",
+	size = {920, 540},
 	float = true,
 })
 
