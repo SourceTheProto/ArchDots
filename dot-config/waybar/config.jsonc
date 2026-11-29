@@ -23,15 +23,11 @@
         "hyprland/workspaces",
         "wlr/taskbar",
         "mpris",
-        "custom/padd"
     ],
 	"modules-center": [
-        "custom/padd",
         "clock",
-        "custom/padd"
     ],
 	"modules-right": [
-        "custom/padd",
         "custom/updates",
         "tray",
         "network#dark",

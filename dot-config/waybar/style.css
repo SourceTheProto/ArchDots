@@ -95,45 +95,25 @@ tooltip {
 }
 
 /* main modules style */
-#backlight,
-#battery,
-#bluetooth,
-#custom-cliphist,
 #clock,
-#custom-cpuinfo,
 #cpu,
-#custom-gpuinfo,
-#idle_inhibitor,
-#custom-keybindhint,
-#language,
 #memory,
 #mpris,
 #network,
-#custom-notifications,
 #custom-power,
-#pulseaudio,
 #wireplumber,
 #taskbar,
-#custom-theme,
 #tray,
 #custom-updates,
-#custom-wallchange,
-#custom-wbar,
 #window,
 #workspaces,
 #custom-l_end,
-#custom-r_end,
-#custom-sl_end,
-#custom-sr_end,
-#custom-rl_end,
-#custom-rr_end {
+#custom-r_end {
     color: @main-fg;
     background: @main-bg;
-    margin: 3px 0px 3px 0px;
+    margin: 0px 0px 0px 0px;
     padding-left: 6px;
     padding-right: 6px;
-    margin-top: 0;
-    margin-bottom: 0;
 }
 
 /* independent modules style */
@@ -147,8 +127,8 @@ tooltip {
 #mpris {
     border-radius: 0px 0px 10px 10px;
     margin-right: 9px;
-    padding-right: 14px;
     margin-left: 9px;
+    padding-right: 14px;
     padding-left: 14px;
 }
 
@@ -162,28 +142,4 @@ tooltip {
     border-radius: 0px 0px 0px 21px;
     margin-left: 9px;
     padding-left: 0px;
-}
-
-#custom-sr_end {
-    border-radius: 0px;
-    margin-right: 9px;
-    padding-right: 3px;
-}
-
-#custom-sl_end {
-    border-radius: 0px;
-    margin-left: 9px;
-    padding-left: 3px;
-}
-
-#custom-rr_end {
-    border-radius: 0px 7px 7px 0px;
-    margin-right: 9px;
-    padding-right: 3px;
-}
-
-#custom-rl_end {
-    border-radius: 7px 0px 0px 7px;
-    margin-left: 9px;
-    padding-left: 3px;
 }
