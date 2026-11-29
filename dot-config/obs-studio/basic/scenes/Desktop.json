@@ -8,7 +8,7 @@
             "id": "pipewire-screen-capture-source",
             "versioned_id": "pipewire-screen-capture-source",
             "settings": {
-                "RestoreToken": "QvtLCJn2VHYpaPpkqa8tpA"
+                "RestoreToken": "P81__m5rojhs3jsxedXiHw"
             },
             "mixers": 0,
             "sync": 0,
@@ -188,7 +188,7 @@
             "id": "pipewire-screen-capture-source",
             "versioned_id": "pipewire-screen-capture-source",
             "settings": {
-                "RestoreToken": "6Ovqg1x3sJ8Q7eDWI72Sqw"
+                "RestoreToken": "I2jprX_ZGZOaG9SJhAMl9Q"
             },
             "mixers": 0,
             "sync": 0,
@@ -582,7 +582,7 @@
             "id": "scene",
             "versioned_id": "scene",
             "settings": {
-                "id_counter": 17,
+                "id_counter": 18,
                 "custom_size": false,
                 "items": [
                     {
@@ -1049,7 +1049,7 @@
     "saved_projectors": [],
     "preview_locked": false,
     "scaling_enabled": false,
-    "scaling_level": -33,
+    "scaling_level": -13,
     "scaling_off_x": 0.0,
     "scaling_off_y": 0.0,
     "virtual-camera": {
