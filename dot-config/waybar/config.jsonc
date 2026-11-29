@@ -72,7 +72,7 @@
 	"modules-right": [
         "custom/padd",
         "tray",
-        "network#dark",
+        "network#light",
         "custom/l_end",
         "wireplumber#microphone",
         "wireplumber",
