@@ -18,6 +18,7 @@ visiblePlugin=rnnoise#0
 outputDevice=alsa_output.pci-0000_0f_00.6.analog-stereo
 plugins=rnnoise#0
 useDefaultOutputDevice=false
+visiblePage=pluginsPage
 visiblePlugin=rnnoise#0
 
 [Style]

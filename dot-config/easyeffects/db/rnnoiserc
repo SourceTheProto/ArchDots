@@ -1,2 +1,6 @@
 [sie][RNNoise#0]
 vadThres=100
+
+[soe][RNNoise#0]
+bypass=true
+vadThres=40
