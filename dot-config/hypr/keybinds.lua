@@ -85,6 +85,11 @@ hl.bind("SUPER + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" })
 hl.bind("SUPER + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind("SUPER + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
+-- Global pasthrough keybinds
+  -- For any games running with gamesope to pass through the fullscreen bind without me giving up my floating bind
+hl.bind("SUPER + SHIFT + F", hl.dsp.pass({ window = "class:gamescope", mods = "SUPER", key = "F" }))
+hl.bind("CONTROL_R + F10", hl.dsp.pass({ window = [[class:com\.obsproject\.Studio]], }))
+
 -- Multimedia keys for volume and LCD brightness
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"),{ locked = true, repeating = true })
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"),     { locked = true, repeating = true })
