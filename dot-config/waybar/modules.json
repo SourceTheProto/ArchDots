@@ -4,7 +4,7 @@
         "format": " ",
         "rotate": 0,
         "on-click": "wlogout",
-        "on-click-right": "sh -c 'pkill waybar; waybar' & disown",
+        "on-click-right": "sh -c 'killall waybar; waybar' & disown",
         "tooltip": false
     },
 
@@ -62,7 +62,7 @@
     },
 
     "clock": {
-        "format": " {:%I:%M %p  󰃭 %m·%d·%y}",
+        "format": "<span font-family='JetBrainsMono Nerd Font'> </span>{:%I:%M %p   %m·%d·%y}",
         "tooltip-format": "<span>{calendar}</span>",
         "calendar": {
             "mode": "month",
@@ -114,10 +114,21 @@
         "min-length": 6
     },
 
-    "network": {
+    "network#light": {
         "interval": 2,
-        "format-wifi": "  <span foreground='#99ffdd'> {bandwidthDownBytes}</span> <span foreground='#ffcc66'> {bandwidthUpBytes}</span>",
-        "format-ethernet": "󰈀 <span foreground='#99ffdd'> {bandwidthDownBytes}</span> <span foreground='#ffcc66'> {bandwidthUpBytes}</span>",
+        "format-wifi": "  <span foreground='#3FF25C'> {bandwidthDownBytes}</span> <span foreground='#48C1F0'> {bandwidthUpBytes}</span>",
+        "format-ethernet": "󰈀 <span foreground='#3FF25C'> {bandwidthDownBytes}</span> <span foreground='#48C1F0'> {bandwidthUpBytes}</span>",
+        "format-linked": "󰈀 {ifname} (No IP)",
+        "format-disconnected": "󰖪",
+        "tooltip": true,
+        "tooltip-format": "Network: <big><b>{essid}</b></big>\nSignal strength: <b>{signaldBm}dBm ({signalStrength}%)</b>\nFrequency: <b>{frequency}MHz</b>\nInterface: <b>{ifname}</b>\nIP: <b>{ipaddr}/{cidr}</b>\nGateway: <b>{gwaddr}</b>\nNetmask: <b>{netmask}</b>",
+        "tooltip-format-disconnected": "Disconnected",
+    },
+
+    "network#dark": {
+        "interval": 2,
+        "format-wifi": "  <span foreground='#15A32D'> {bandwidthDownBytes}</span> <span foreground='#2395C2'> {bandwidthUpBytes}</span>",
+        "format-ethernet": "󰈀 <span foreground='#15A32D'> {bandwidthDownBytes}</span> <span foreground='#2395C2'> {bandwidthUpBytes}</span>",
         "format-linked": "󰈀 {ifname} (No IP)",
         "format-disconnected": "󰖪",
         "tooltip": true,

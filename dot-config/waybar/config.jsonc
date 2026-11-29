@@ -34,7 +34,7 @@
         "custom/padd",
         "custom/updates",
         "tray",
-        "network",
+        "network#dark",
         "custom/l_end",
         "wireplumber#microphone",
         "wireplumber",
@@ -71,7 +71,8 @@
     ],
 	"modules-right": [
         "custom/padd",
-        "network",
+        "tray",
+        "network#dark",
         "custom/l_end",
         "wireplumber#microphone",
         "wireplumber",

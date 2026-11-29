@@ -1,0 +1,10 @@
+@define-color bar-bg rgba(0, 0, 0, 0);
+
+@define-color main-bg rgba(200, 200, 210, 0.6);
+@define-color main-fg #0d0d2d;
+
+@define-color wb-act-bg #262d48;
+@define-color wb-act-fg #c8c8d2;
+
+@define-color wb-hvr-bg #f5c2e7;
+@define-color wb-hvr-fg #0d0d2d;
