@@ -17,9 +17,13 @@
 }
 
 configuration {
-    modi: "drun";
+    modes: [
+        "drun",
+        "power:~/.config/rofi/scripts/wrongmode.sh"
+    ];
     show-icons: true;
     display-drun: "";
+    display-power: "󰐥 ";
 }
 
 listview {

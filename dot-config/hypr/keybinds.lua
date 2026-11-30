@@ -3,9 +3,10 @@
 ------------------
 
 local menu         = "rofi -show drun"
+local powermenu    = "rofi -config ~/.config/rofi/power.rasi -show power"
 local terminal     = "kitty"
 local fileManager  = "dolphin"
-local taskManager  = terminal .. " sh -c btop"
+local taskManager  = terminal .. "btop"
 local locker       = "hyprlock"
 local screeshotter = "flameshot gui"
 local clipboard    = "cursor-clip-toggle"
@@ -32,13 +33,13 @@ hl.bind("SUPER + ESCAPE",         hl.dsp.exec_cmd(taskManager))
 hl.bind("SUPER + ALT + L",        hl.dsp.exec_cmd(locker))
 hl.bind("PRINT",                  hl.dsp.exec_cmd(screeshotter))
 hl.bind("SUPER + V",              hl.dsp.exec_cmd(clipboard))
+hl.bind("CONTROL + ALT + DELETE", hl.dsp.exec_cmd(powermenu))
+hl.bind("SUPER + SHIFT + Q",      hl.dsp.exec_cmd("hyprctl kill"))
 
 -- Window Manipulation
 hl.bind("SUPER + Q",              hl.dsp.window.close())
 hl.bind("SUPER + F",              hl.dsp.window.float({ action = "toggle" }))
 hl.bind("SUPER + W",              hl.dsp.layout("togglesplit"))
-hl.bind("CONTROL + ALT + DELETE", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
-hl.bind("SUPER + SHIFT + Q",      hl.dsp.exec_cmd("hyprctl kill"))
 
 -- Window Traversal & Transposition (Vim binds)
 hl.bind("SUPER + H", hl.dsp.focus({ direction = "left" }))
