@@ -101,7 +101,8 @@ hl.window_rule({
 })
 
 -- Force apps to open on second monitor workspaces
-hl.window_rule({ match = { class = "spotify" },                  workspace = "S",   monitor = "DP-1", })
+hl.window_rule({ match = { class = "spotify" },                  workspace = "M",   monitor = "DP-1", })
+hl.window_rule({ match = { class = "org.fooyin.fooyin" },        workspace = "M",   monitor = "DP-1", })
 hl.window_rule({ match = { class = "discord" },                  workspace = "D",   monitor = "DP-1", })
 hl.window_rule({ match = { title = "Discord Popout" },           workspace = "D-P", monitor = "DP-1", })
 hl.window_rule({ match = { class = "app.fluxer.FluxerDesktop" }, workspace = "F",   monitor = "DP-1", })

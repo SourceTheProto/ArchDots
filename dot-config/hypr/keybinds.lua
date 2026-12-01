@@ -61,12 +61,12 @@ for i = 1, 10 do
 end
 
 -- Named workspaces for persistent apps (with windowrules) above the right hand homerow
-hl.bind("SUPER + Y", hl.dsp.focus({ workspace = "S" })) -- Spotify/Music
+hl.bind("SUPER + Y", hl.dsp.focus({ workspace = "M" })) -- Spotify/Music
 hl.bind("SUPER + U", hl.dsp.focus({ workspace = "D-P" })) -- Discord Popout
 hl.bind("SUPER + I", hl.dsp.focus({ workspace = "D" })) -- Discord
 hl.bind("SUPER + O", hl.dsp.focus({ workspace = "F" })) -- Fluxer
 hl.bind("SUPER + P", hl.dsp.focus({ workspace = "T" })) -- Telegram
-hl.bind("SUPER + SHIFT + Y", hl.dsp.window.move({ workspace = "S" }))
+hl.bind("SUPER + SHIFT + Y", hl.dsp.window.move({ workspace = "M" }))
 hl.bind("SUPER + SHIFT + U", hl.dsp.window.move({ workspace = "D-P" }))
 hl.bind("SUPER + SHIFT + I", hl.dsp.window.move({ workspace = "D" }))
 hl.bind("SUPER + SHIFT + O", hl.dsp.window.move({ workspace = "F" }))
