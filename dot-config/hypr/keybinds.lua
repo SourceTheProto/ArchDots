@@ -19,9 +19,11 @@ local notes        = "obsidian"
 ---------------------
 
 -- Program Shortcuts
-hl.bind("SUPER + B", hl.dsp.exec_cmd(browser))
 hl.bind("SUPER + C", hl.dsp.exec_cmd(calculator))
+hl.bind("SUPER + B", hl.dsp.exec_cmd(browser))
 hl.bind("SUPER + N", hl.dsp.exec_cmd(notes))
+hl.bind("SUPER + M", hl.dsp.exec_cmd("steam"))
+hl.bind("SUPER + COMMA", hl.dsp.exec_cmd("obs"))
 
 -- Component Shortcuts
 hl.bind("SUPER + RETURN",         hl.dsp.exec_cmd(terminal))
