@@ -43,7 +43,7 @@
 
     "mpris": {
         "interval": 1,
-        "format": "{player_icon} | {artist} - {title} | {status_icon} {position}/{length}",
+        "format": "<span font-family='JetBrainsMono'>{player_icon} </span> | {artist} - {title} | {status_icon} {position}/{length}",
         "title-len": 20,
         "format-stopped": "󰝛",
         "tooltip-format": "{player_icon} Now Playing:\nTitle: {title}\nArtist: {artist}\nAlbum: {album}\n{status_icon} {position}/{length}",
@@ -51,7 +51,6 @@
         "player-icons": {
             "default": "",
             "spotify": "",
-            "mpv": "",
             "firefox": "",
         },
         "status-icons": {
