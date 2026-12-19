@@ -94,37 +94,7 @@
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
             "monitoring_enabled": false,
-            "private_settings": {},
-            "filters": [
-                {
-                    "prev_ver": 553648131,
-                    "name": "Noise Gate",
-                    "uuid": "b2e60295-f727-4931-9ff5-d57aed0e1401",
-                    "id": "noise_gate_filter",
-                    "versioned_id": "noise_gate_filter",
-                    "settings": {
-                        "open_threshold": -15.0,
-                        "close_threshold": -22.0
-                    },
-                    "mixers": 255,
-                    "sync": 0,
-                    "flags": 0,
-                    "volume": 1.0,
-                    "balance": 0.5,
-                    "enabled": true,
-                    "muted": false,
-                    "push-to-mute": false,
-                    "push-to-mute-delay": 0,
-                    "push-to-talk": false,
-                    "push-to-talk-delay": 0,
-                    "hotkeys": {},
-                    "deinterlace_mode": 0,
-                    "deinterlace_field_order": 0,
-                    "monitoring_type": 0,
-                    "monitoring_enabled": false,
-                    "private_settings": {}
-                }
-            ]
+            "private_settings": {}
         },
         {
             "prev_ver": 553648131,
@@ -161,7 +131,7 @@
             "versioned_id": "pipewire-screen-capture-source",
             "settings": {
                 "ShowCursor": false,
-                "RestoreToken": "DjkQNyBsRaSRvOIeuwTIkA"
+                "RestoreToken": "iYoI6AqrM3QusUsFs4yAFg"
             },
             "mixers": 0,
             "sync": 0,
@@ -188,7 +158,7 @@
             "id": "pipewire-screen-capture-source",
             "versioned_id": "pipewire-screen-capture-source",
             "settings": {
-                "RestoreToken": "I2jprX_ZGZOaG9SJhAMl9Q"
+                "RestoreToken": "zWqhrRqiI_ZAkz03QF_95w"
             },
             "mixers": 0,
             "sync": 0,
@@ -490,7 +460,7 @@
                     {
                         "name": "Game",
                         "source_uuid": "3083fcff-a374-4b1e-b2b9-71eee9468b33",
-                        "visible": false,
+                        "visible": true,
                         "locked": false,
                         "rot": 0.0,
                         "scale_ref": {
