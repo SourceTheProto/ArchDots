@@ -61,7 +61,7 @@
 
     "clock": {
         "format": "<span font-family='JetBrainsMono Nerd Font'> </span>{:%I:%M %p   %m·%d·%y}",
-        "tooltip-format": "<span>{calendar}</span>",
+        "tooltip-format": "<span font-family='JetBrainsMono Nerd Font'>{calendar}</span>",
         "calendar": {
             "mode": "month",
             "mode-mon-col": 3,
