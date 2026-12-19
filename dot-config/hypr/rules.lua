@@ -100,6 +100,16 @@ hl.window_rule({
 	float = true,
 })
 
+hl.window_rule({
+	match = {
+		class = "org.fooyin.fooyin",
+		title = "Search ((Library)|(Playlist))",
+	},
+
+	move = "monitor_w/2-860/2 monitor_h/2-400/2",
+	size = {860, 400},
+})
+
 -- Force apps to open on second monitor workspaces
 hl.window_rule({ match = { class = "spotify" },                  workspace = "M",   monitor = "DP-1", })
 hl.window_rule({ match = { class = "org.fooyin.fooyin" },        workspace = "M",   monitor = "DP-1", })
